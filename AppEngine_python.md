@@ -18,8 +18,9 @@ gcloud app browse
 
 ## Settings
 * app.yaml
-  examples:
-  * python-docs-samples - flask - hello_world
+  * [reference document](https://cloud.google.com/appengine/docs/standard/python/config/appref)
+  * examples:
+    * python-docs-samples - flask - hello_world
 ```
 runtime: python27
 api_version: 1
