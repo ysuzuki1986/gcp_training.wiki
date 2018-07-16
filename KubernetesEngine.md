@@ -1,5 +1,5 @@
 ### Samples
-* create a wordpress cluster
+* create a wordpress container
   1. install kuberctl
   ```
   sudo gcloud components install kubectl
@@ -23,4 +23,15 @@
   6. delete service and deployment
   ```
   kubectl delete services wordpress
+  kubectl delete deployments wordpress
+  ```
+  7. delete cluster
+  ```
+  gcloud container clusters delete [cluster name]
+  ```
+* create nginx container
+  ```
+  kubectl run nginx --image=nginx --replicas=2
+  kubectl expose deployment nginx --port=80 --type=LoadBalancer
+  kubectl describe services
   ```
