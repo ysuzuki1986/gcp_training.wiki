@@ -18,3 +18,5 @@ cbt set test-table r1 testcf:column1=test-value
 cbt read test-table
 cbt deletetable test-table
 ```
+* cbt readコマンドに指定できるのはrowのprefix、start、end、countくらいで複雑なクエリは投げられない。
+* 複雑なデータ処理を行うためにはAPIを使うかCloudDataprocを利用することになる。
